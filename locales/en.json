@@ -35,6 +35,7 @@
   ],
   "venues": [
     {"name": "Zappa Baza", "sub": "Belgrade"},
+    {"name": "Ložionica", "sub": "Belgrade"},
     {"name": "Alexey Kozlov Club", "sub": "Moscow"},
     {"name": "Andrei Makarevich Jam Club", "sub": "Moscow"},
     {"name": "Hard Rock Cafe", "sub": "Moscow"},
